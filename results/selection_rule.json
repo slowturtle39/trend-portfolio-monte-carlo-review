@@ -1,0 +1,77 @@
+{
+  "rule_cells": [
+    "S3_R_w0p0_base",
+    "S3_R_w0p5_base",
+    "S3_R_w1p0_base",
+    "S3_C_w0p0_base",
+    "S3_C_w0p5_base",
+    "S3_C_w1p0_base",
+    "S3_R_w0p5_trend020",
+    "S3_C_w0p5_trend020"
+  ],
+  "floor_passing_shortlist": 70,
+  "top_median_mix": "G_1_0_0_0_0_0_9",
+  "top_median_eur": 3708213.5330145927,
+  "band_threshold_eur": 3522802.8563638628,
+  "band": [
+    {
+      "mix": "G_1_0_0_0_0_0_9",
+      "definition": "SC2X 10 / MAN 90",
+      "wealth_P50_EUR": 3708213.5330145927,
+      "unit_maxDD_P90": 0.6476241558389378,
+      "unit_DD_over_50_share": 0.55484,
+      "qualifies_vs_top": false
+    },
+    {
+      "mix": "G_2_0_0_0_0_0_8",
+      "definition": "SC2X 20 / MAN 80",
+      "wealth_P50_EUR": 3689614.3129171636,
+      "unit_maxDD_P90": 0.6834078743659427,
+      "unit_DD_over_50_share": 0.67556,
+      "qualifies_vs_top": false
+    },
+    {
+      "mix": "G_3_0_0_0_0_0_7",
+      "definition": "SC2X 30 / MAN 70",
+      "wealth_P50_EUR": 3623122.830695362,
+      "unit_maxDD_P90": 0.7161503058695124,
+      "unit_DD_over_50_share": 0.76686,
+      "qualifies_vs_top": false
+    },
+    {
+      "mix": "G_0_0_0_0_0_0_10",
+      "definition": "MAN 100",
+      "wealth_P50_EUR": 3564548.7982238056,
+      "unit_maxDD_P90": 0.6155741728041219,
+      "unit_DD_over_50_share": 0.41838,
+      "qualifies_vs_top": true
+    },
+    {
+      "mix": "G_1_0_0_0_0_1_8",
+      "definition": "SC2X 10 / GOLD 10 / MAN 80",
+      "wealth_P50_EUR": 3561410.2531332574,
+      "unit_maxDD_P90": 0.5896928198576524,
+      "unit_DD_over_50_share": 0.32758,
+      "qualifies_vs_top": true
+    },
+    {
+      "mix": "G_2_0_0_0_0_1_7",
+      "definition": "SC2X 20 / GOLD 10 / MAN 70",
+      "wealth_P50_EUR": 3551591.9263953534,
+      "unit_maxDD_P90": 0.6316256367383751,
+      "unit_DD_over_50_share": 0.47494,
+      "qualifies_vs_top": false
+    },
+    {
+      "mix": "G_4_0_0_0_0_0_6",
+      "definition": "SC2X 40 / MAN 60",
+      "wealth_P50_EUR": 3531122.769863176,
+      "unit_maxDD_P90": 0.7462084810314282,
+      "unit_DD_over_50_share": 0.8332,
+      "qualifies_vs_top": false
+    }
+  ],
+  "pick": "G_1_0_0_0_0_1_8",
+  "pick_definition": "SC2X 10 / GOLD 10 / MAN 80",
+  "note": "Rule applied in the central cell (R, w=0.5, base). Band = within 5% of top median; a band mix replaces the top only if its P90 max drawdown is >=5 points shallower or its share of paths with a >50% fall is >=10 points lower; the shallowest-P90 qualifier is taken."
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "US_10Y",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-09-01&coed=2026-10-30",
+    "retrieved": "2026-11-02",
+    "file": "mc/v3/data/US_10Y.csv",
+    "sha256": "435109384b284477c3a3147105e883294ccdc150637d5f0a35e62697fdd1c809",
+    "accepted": true
+  },
+  {
+    "name": "US_CASH",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2026-09-01&coed=2026-10-30",
+    "retrieved": "2026-11-02",
+    "file": "mc/v3/data/US_CASH.csv",
+    "sha256": "0c53a79237e5ec5b92bbcafd917d594c4a0c665a3014d57b1067bff29fdd4129",
+    "accepted": true
+  },
+  {
+    "name": "EUR_CASH",
+    "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2026-09-01&endPeriod=2026-10-30&format=csvdata",
+    "retrieved": "2026-11-02",
+    "file": "mc/v3/data/EUR_CASH.csv",
+    "sha256": "3c27f13331c8aa468370dc51d2af8569bfe8749eca437fb3ff30f4acde89e3eb",
+    "accepted": true
+  },
+  {
+    "name": "DE_10Y",
+    "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&startPeriod=2026-09-01&endPeriod=2026-10-30",
+    "retrieved": "2026-11-02",
+    "file": "mc/v3/data/DE_10Y.csv",
+    "sha256": "3511be104d0a9ef86e24c63f188bf99a9a1f4de6ed4093fef860d47646225df8",
+    "accepted": true
+  },
+  {
+    "name": "DE_30Y",
+    "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A640.000000WT3030.A?format=csv&lang=en&startPeriod=2026-09-01&endPeriod=2026-10-30",
+    "retrieved": "2026-11-02",
+    "file": "mc/v3/data/DE_30Y.csv",
+    "sha256": "af9181f1972e1ac1214323dcc3a8ce238b02d53e5ba1f16c422e961f7965ebfb",
+    "accepted": true
+  }
+]

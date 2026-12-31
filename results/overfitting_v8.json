@@ -1,0 +1,9 @@
+{
+  "cscv_pbo": 0.7216783216783217,
+  "partitions": 12870,
+  "grid_mixes": 8008,
+  "method": "16 contiguous blocks; annualized real static unit-price log growth, monthly target rebalancing",
+  "early_to_late_rank_min": 496,
+  "early_to_late_rank_max": 1912,
+  "limitation": "CSCV, era and w use synchronous static unit-price scores, not R median MC selections; v3-17 accepts these report-only approximations"
+}

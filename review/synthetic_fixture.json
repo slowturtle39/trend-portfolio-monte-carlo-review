@@ -1,0 +1,51 @@
+{
+  "purpose": "Deterministic artificial returns only; not a market backtest or historical data.",
+  "months": 360,
+  "initial_eur": 80000,
+  "monthly_contribution_eur": 2000,
+  "asset": "EQ",
+  "trade_cost": 0,
+  "paths": [
+    {
+      "name": "flat",
+      "monthly_return": 0,
+      "monthly_inflation": 0,
+      "first_month_override": null,
+      "expected_terminal_eur": 800000,
+      "expected_tw_cagr": 0,
+      "expected_max_drawdown": 0
+    },
+    {
+      "name": "steady",
+      "monthly_return": 0.005,
+      "monthly_inflation": 0,
+      "first_month_override": null,
+      "expected_terminal_eur": 2500881.2523107594,
+      "expected_tw_cagr": 0.06167781186449828,
+      "expected_max_drawdown": 0
+    },
+    {
+      "name": "first_month_loss",
+      "monthly_return": 0,
+      "monthly_inflation": 0,
+      "first_month_override": -0.25,
+      "expected_terminal_eur": 779500,
+      "expected_tw_cagr": -0.009543570712262861,
+      "expected_max_drawdown": 0.25
+    },
+    {
+      "name": "inflation_matched",
+      "monthly_return": 0.001,
+      "monthly_inflation": 0.001,
+      "first_month_override": null,
+      "expected_terminal_eur": 685000.7254505618,
+      "expected_tw_cagr": 0,
+      "expected_max_drawdown": 0
+    }
+  ],
+  "fee_test": {
+    "trade_cost": 0.0025,
+    "expected_terminal_eur": 798004.9875311721,
+    "expected_fees_eur": 1995.0124688278884
+  }
+}

@@ -1,0 +1,3 @@
+# Result extracts
+
+Selected rows and columns copied at full precision from the original result files of the second run (Stage 3/4) and the two post-hoc follow-ups. Mix codes `G_a_b_c_d_e_f_g` = SC2X/EQ/NTSG/TR/DTEH/GOLD/MAN in tens; 5-part codes are legacy SC2X/EQ/NTSG/TR/DTEH mixes. TR = equal DBi/BNP. CUR-NOW = the author's holdings (weights withheld). Wealth in real EUR at year 30; drawdowns are of the real unit price; `years_to_*_P50` are conditional on reaching the target; `*_not_reached_share` gives the complement. Cells: S3_<world>_w<w>_<variant>; follow-up files are post hoc and reuse the Stage 3 seeds.
